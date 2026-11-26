@@ -1,3 +1,7 @@
+> **Repositorio independiente** — separado de `Actividades-2.0` el 26/11/2026.
+> GitHub: https://github.com/alitomaier2010-netizen/ACT08-JuegoDeNaves
+> GitLab: https://gitlab.com/Alitopro/ACT08-JuegoDeNaves
+
 # Juego de Naves — POO en C++ (class Nave)
 
 **Actividad 8 — Programación Orientada a Objetos (POO) en C++: juego de naves en consola** · Laboratorio de Programación · 5.º 3.ª A-B · E.E.S.T. N.º 1 «Eduardo Ader»
